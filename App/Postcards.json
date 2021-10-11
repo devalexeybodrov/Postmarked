@@ -1,0 +1,8 @@
+[
+  { "id": "lisbon", "city": "Lisbon", "country": "Portugal", "scene": "harbor" },
+  { "id": "kyoto", "city": "Kyoto", "country": "Japan", "scene": "peaks" },
+  { "id": "merzouga", "city": "Merzouga", "country": "Morocco", "scene": "dunes" },
+  { "id": "como", "city": "Como", "country": "Italy", "scene": "islands" },
+  { "id": "skye", "city": "Skye", "country": "Scotland", "scene": "cliffs" },
+  { "id": "ubud", "city": "Ubud", "country": "Indonesia", "scene": "hills" }
+]
