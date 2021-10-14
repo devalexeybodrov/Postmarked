@@ -1,0 +1,416 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C0BF559B54871D41DB3AB15 /* AlbumController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF2DEF7CF26B7710B7D32D4A /* AlbumController.swift */; };
+		2F46BF5D3405469F4ED887FE /* PostcardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1CD1D1803FF7B13A9C50568 /* PostcardCell.swift */; };
+		3ED51ABDC59B119FA3C544CC /* Landscape.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10DD4817CE3559C3930E428 /* Landscape.swift */; };
+		4A52CE0594D6D4506956D319 /* PostcardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 133CB6F07F868BECB124A7A5 /* PostcardTests.swift */; };
+		833254A7110385CD819A57D1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE412A4B24254FECD9E9A9E5 /* AppDelegate.swift */; };
+		8A3A15B4FBBAC32E98D707A1 /* Postcards.json in Resources */ = {isa = PBXBuildFile; fileRef = CF8BBFE550A44B202B47C105 /* Postcards.json */; };
+		E9C01133A2A9359261DA1422 /* Postcard.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACFC7111AF57BCE941331878 /* Postcard.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		81B3E7AE65212A1DE96948D5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 06CAC204174E2C36A36949EC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ECAEC6D2CEF2C271A489A5D2;
+			remoteInfo = Postmarked;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		133CB6F07F868BECB124A7A5 /* PostcardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostcardTests.swift; sourceTree = "<group>"; };
+		2DE62DED70D217204EA13315 /* Postmarked.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Postmarked.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4092D941B0689D3339DAACAA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		ACFC7111AF57BCE941331878 /* Postcard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Postcard.swift; sourceTree = "<group>"; };
+		C1CD1D1803FF7B13A9C50568 /* PostcardCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostcardCell.swift; sourceTree = "<group>"; };
+		CF8BBFE550A44B202B47C105 /* Postcards.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Postcards.json; sourceTree = "<group>"; };
+		DE412A4B24254FECD9E9A9E5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		DF2DEF7CF26B7710B7D32D4A /* AlbumController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumController.swift; sourceTree = "<group>"; };
+		E8922DED8125A48C4C4056CF /* PostmarkedTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PostmarkedTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10DD4817CE3559C3930E428 /* Landscape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Landscape.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		59A0E2D2880A42541ACDAB54 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				133CB6F07F868BECB124A7A5 /* PostcardTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		5AF31A55E491CD8046B83BC4 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DF2DEF7CF26B7710B7D32D4A /* AlbumController.swift */,
+				DE412A4B24254FECD9E9A9E5 /* AppDelegate.swift */,
+				4092D941B0689D3339DAACAA /* Info.plist */,
+				F10DD4817CE3559C3930E428 /* Landscape.swift */,
+				ACFC7111AF57BCE941331878 /* Postcard.swift */,
+				C1CD1D1803FF7B13A9C50568 /* PostcardCell.swift */,
+				CF8BBFE550A44B202B47C105 /* Postcards.json */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7BF9FCC6AC9F18B418D00DDE = {
+			isa = PBXGroup;
+			children = (
+				5AF31A55E491CD8046B83BC4 /* App */,
+				59A0E2D2880A42541ACDAB54 /* Tests */,
+				E61585911158C243FBA8863C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E61585911158C243FBA8863C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2DE62DED70D217204EA13315 /* Postmarked.app */,
+				E8922DED8125A48C4C4056CF /* PostmarkedTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A7349AD3E4076A9F04BC56C5 /* PostmarkedTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69F3963B3797BC02367199B3 /* Build configuration list for PBXNativeTarget "PostmarkedTests" */;
+			buildPhases = (
+				A2079D38F8AB69F5C88E641D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				56FFFD8B60C672C11A11D826 /* PBXTargetDependency */,
+			);
+			name = PostmarkedTests;
+			packageProductDependencies = (
+			);
+			productName = PostmarkedTests;
+			productReference = E8922DED8125A48C4C4056CF /* PostmarkedTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		ECAEC6D2CEF2C271A489A5D2 /* Postmarked */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E105A4DFAD9D6CD30BE8D48 /* Build configuration list for PBXNativeTarget "Postmarked" */;
+			buildPhases = (
+				184B9B7700BEE1FA0FEE7078 /* Sources */,
+				29A0C6712BBA340F3CD290E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Postmarked;
+			packageProductDependencies = (
+			);
+			productName = Postmarked;
+			productReference = 2DE62DED70D217204EA13315 /* Postmarked.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		06CAC204174E2C36A36949EC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1300;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = C2E2A2FE19785BAA8986143F /* Build configuration list for PBXProject "Postmarked" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7BF9FCC6AC9F18B418D00DDE;
+			minimizedProjectReferenceProxies = 1;
+			productRefGroup = E61585911158C243FBA8863C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ECAEC6D2CEF2C271A489A5D2 /* Postmarked */,
+				A7349AD3E4076A9F04BC56C5 /* PostmarkedTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		29A0C6712BBA340F3CD290E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A3A15B4FBBAC32E98D707A1 /* Postcards.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		184B9B7700BEE1FA0FEE7078 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C0BF559B54871D41DB3AB15 /* AlbumController.swift in Sources */,
+				833254A7110385CD819A57D1 /* AppDelegate.swift in Sources */,
+				3ED51ABDC59B119FA3C544CC /* Landscape.swift in Sources */,
+				E9C01133A2A9359261DA1422 /* Postcard.swift in Sources */,
+				2F46BF5D3405469F4ED887FE /* PostcardCell.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2079D38F8AB69F5C88E641D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A52CE0594D6D4506956D319 /* PostcardTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		56FFFD8B60C672C11A11D826 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ECAEC6D2CEF2C271A489A5D2 /* Postmarked */;
+			targetProxy = 81B3E7AE65212A1DE96948D5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		114C403F342B3682278329A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.devalexeybodrov.Postmarked;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		17455C3844200B474214EFF5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		76141F29FB6C13B5035E4E12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.devalexeybodrov.PostmarkedTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Postmarked.app/Postmarked";
+			};
+			name = Release;
+		};
+		ACBF4ABC325E336800424010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CC2C618B75E46D098C7F68FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.devalexeybodrov.PostmarkedTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Postmarked.app/Postmarked";
+			};
+			name = Debug;
+		};
+		D5B0A25A5E773C514CCE4F5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.devalexeybodrov.Postmarked;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2E105A4DFAD9D6CD30BE8D48 /* Build configuration list for PBXNativeTarget "Postmarked" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5B0A25A5E773C514CCE4F5A /* Debug */,
+				114C403F342B3682278329A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69F3963B3797BC02367199B3 /* Build configuration list for PBXNativeTarget "PostmarkedTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC2C618B75E46D098C7F68FC /* Debug */,
+				76141F29FB6C13B5035E4E12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C2E2A2FE19785BAA8986143F /* Build configuration list for PBXProject "Postmarked" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACBF4ABC325E336800424010 /* Debug */,
+				17455C3844200B474214EFF5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 06CAC204174E2C36A36949EC /* Project object */;
+}
