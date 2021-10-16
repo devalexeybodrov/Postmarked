@@ -1,7 +1,11 @@
 import UIKit
 
 final class AlbumController: UICollectionViewController, UICollectionViewDelegateFlowLayout {
-    private var cards: [Postcard] = []
+    private var album = Album()
+    private let filter = UISegmentedControl(items: ["All", "Saved"])
+    private var cards: [Postcard] {
+        album.cards(savedOnly: filter.selectedSegmentIndex == 1)
+    }
 
     // MARK: - Initialization
 
@@ -26,7 +30,10 @@ final class AlbumController: UICollectionViewController, UICollectionViewDelegat
         collectionView.backgroundColor = .systemGroupedBackground
         collectionView.register(PostcardCell.self, forCellWithReuseIdentifier: PostcardCell.identifier)
         do {
-            cards = try Postcard.load()
+            album = try Album(cards: Postcard.load())
+            filter.selectedSegmentIndex = 0
+            filter.addTarget(self, action: #selector(refresh), for: .valueChanged)
+            navigationItem.titleView = filter
         } catch {
             let message = UILabel()
             message.textAlignment = .center
@@ -47,8 +54,17 @@ final class AlbumController: UICollectionViewController, UICollectionViewDelegat
     ) -> UICollectionViewCell {
         let cell = collectionView.dequeueReusableCell(withReuseIdentifier: PostcardCell.identifier, for: indexPath)
         let card = cards[indexPath.item]
-        (cell as? PostcardCell)?.show(card)
+        (cell as? PostcardCell)?.show(card, saved: album.contains(card))
         return cell
+    }
+
+    override func collectionView(_: UICollectionView, didSelectItemAt indexPath: IndexPath) {
+        album.toggle(cards[indexPath.item])
+        refresh()
+    }
+
+    @objc private func refresh() {
+        collectionView.reloadData()
     }
 
     func collectionView(

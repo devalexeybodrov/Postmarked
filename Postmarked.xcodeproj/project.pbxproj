@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		0C0BF559B54871D41DB3AB15 /* AlbumController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF2DEF7CF26B7710B7D32D4A /* AlbumController.swift */; };
+		2151BE32CA9AF1CA1A056C17 /* Album.swift in Sources */ = {isa = PBXBuildFile; fileRef = 635FB3CE86C676F2D411264A /* Album.swift */; };
 		2F46BF5D3405469F4ED887FE /* PostcardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1CD1D1803FF7B13A9C50568 /* PostcardCell.swift */; };
 		3ED51ABDC59B119FA3C544CC /* Landscape.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10DD4817CE3559C3930E428 /* Landscape.swift */; };
 		4A52CE0594D6D4506956D319 /* PostcardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 133CB6F07F868BECB124A7A5 /* PostcardTests.swift */; };
@@ -30,6 +31,7 @@
 		133CB6F07F868BECB124A7A5 /* PostcardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostcardTests.swift; sourceTree = "<group>"; };
 		2DE62DED70D217204EA13315 /* Postmarked.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Postmarked.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4092D941B0689D3339DAACAA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		635FB3CE86C676F2D411264A /* Album.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Album.swift; sourceTree = "<group>"; };
 		ACFC7111AF57BCE941331878 /* Postcard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Postcard.swift; sourceTree = "<group>"; };
 		C1CD1D1803FF7B13A9C50568 /* PostcardCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostcardCell.swift; sourceTree = "<group>"; };
 		CF8BBFE550A44B202B47C105 /* Postcards.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Postcards.json; sourceTree = "<group>"; };
@@ -51,6 +53,7 @@
 		5AF31A55E491CD8046B83BC4 /* App */ = {
 			isa = PBXGroup;
 			children = (
+				635FB3CE86C676F2D411264A /* Album.swift */,
 				DF2DEF7CF26B7710B7D32D4A /* AlbumController.swift */,
 				DE412A4B24254FECD9E9A9E5 /* AppDelegate.swift */,
 				4092D941B0689D3339DAACAA /* Info.plist */,
@@ -166,6 +169,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2151BE32CA9AF1CA1A056C17 /* Album.swift in Sources */,
 				0C0BF559B54871D41DB3AB15 /* AlbumController.swift in Sources */,
 				833254A7110385CD819A57D1 /* AppDelegate.swift in Sources */,
 				3ED51ABDC59B119FA3C544CC /* Landscape.swift in Sources */,
