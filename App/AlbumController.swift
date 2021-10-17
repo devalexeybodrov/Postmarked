@@ -64,6 +64,15 @@ final class AlbumController: UICollectionViewController, UICollectionViewDelegat
     }
 
     @objc private func refresh() {
+        collectionView.backgroundView = nil
+        if cards.isEmpty {
+            let message = UILabel()
+            message.textAlignment = .center
+            message.numberOfLines = 0
+            message.textColor = .secondaryLabel
+            message.text = "No saved postcards yet.\nTap a card in All to keep it here."
+            collectionView.backgroundView = message
+        }
         collectionView.reloadData()
     }
 
