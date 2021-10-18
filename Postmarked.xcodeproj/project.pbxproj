@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		0C0BF559B54871D41DB3AB15 /* AlbumController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF2DEF7CF26B7710B7D32D4A /* AlbumController.swift */; };
+		2034130EF82B2F94425D15DA /* AlbumTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6A4B0F1AB85171B48AD1ED5 /* AlbumTests.swift */; };
 		2151BE32CA9AF1CA1A056C17 /* Album.swift in Sources */ = {isa = PBXBuildFile; fileRef = 635FB3CE86C676F2D411264A /* Album.swift */; };
 		2F46BF5D3405469F4ED887FE /* PostcardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1CD1D1803FF7B13A9C50568 /* PostcardCell.swift */; };
 		3ED51ABDC59B119FA3C544CC /* Landscape.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10DD4817CE3559C3930E428 /* Landscape.swift */; };
@@ -35,6 +36,7 @@
 		ACFC7111AF57BCE941331878 /* Postcard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Postcard.swift; sourceTree = "<group>"; };
 		C1CD1D1803FF7B13A9C50568 /* PostcardCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostcardCell.swift; sourceTree = "<group>"; };
 		CF8BBFE550A44B202B47C105 /* Postcards.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Postcards.json; sourceTree = "<group>"; };
+		D6A4B0F1AB85171B48AD1ED5 /* AlbumTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumTests.swift; sourceTree = "<group>"; };
 		DE412A4B24254FECD9E9A9E5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		DF2DEF7CF26B7710B7D32D4A /* AlbumController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumController.swift; sourceTree = "<group>"; };
 		E8922DED8125A48C4C4056CF /* PostmarkedTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PostmarkedTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -45,6 +47,7 @@
 		59A0E2D2880A42541ACDAB54 /* Tests */ = {
 			isa = PBXGroup;
 			children = (
+				D6A4B0F1AB85171B48AD1ED5 /* AlbumTests.swift */,
 				133CB6F07F868BECB124A7A5 /* PostcardTests.swift */,
 			);
 			path = Tests;
@@ -182,6 +185,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2034130EF82B2F94425D15DA /* AlbumTests.swift in Sources */,
 				4A52CE0594D6D4506956D319 /* PostcardTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
